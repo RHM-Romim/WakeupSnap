@@ -24,17 +24,17 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Topic :: Multimedia :: Sound/Audio :: Analysis",
 ]
-
-[project.urls]
-Homepage = "https://github.com/RHM-Romim/WakeupSnap"
-Repository = "https://github.com/RHM-Romim/WakeupSnap"
-Issues = "https://github.com/RHM-Romim/WakeupSnap/issues"
 dependencies = [
     "numpy>=2.0.0",
     "scipy>=1.14.0",
     "sounddevice>=0.5.0",
     "PySide6>=6.8.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/RHM-Romim/WakeupSnap"
+Repository = "https://github.com/RHM-Romim/WakeupSnap"
+Issues = "https://github.com/RHM-Romim/WakeupSnap/issues"
 
 [project.optional-dependencies]
 dev = [
