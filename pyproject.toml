@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wakeupsnap"
+version = "1.0.0"
+description = "Windows finger-snap sound detector and application launcher with personalized snap-vs-voice calibration."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "RHM-Romim" },
+]
+keywords = ["windows", "audio", "dsp", "finger-snap", "launcher", "pyside6"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Win32 (MS Windows)",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+]
+
+[project.urls]
+Homepage = "https://github.com/RHM-Romim/WakeupSnap"
+Repository = "https://github.com/RHM-Romim/WakeupSnap"
+Issues = "https://github.com/RHM-Romim/WakeupSnap/issues"
+dependencies = [
+    "numpy>=2.0.0",
+    "scipy>=1.14.0",
+    "sounddevice>=0.5.0",
+    "PySide6>=6.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pyinstaller>=6.11.0",
+]
+
+[project.scripts]
+wakeupsnap = "wakeupsnap.app:main"
+
+[project.gui-scripts]
+wakeupsnap-gui = "wakeupsnap.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v"
